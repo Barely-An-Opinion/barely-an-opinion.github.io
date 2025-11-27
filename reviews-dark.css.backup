@@ -1,0 +1,319 @@
+/* Dark Theme for Movie Reviews */
+
+.dark-mode {
+    --text-primary: #e8e8e8;
+    --text-secondary: #a0a0a0;
+    --text-tertiary: #707070;
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #1a1a1a;
+    --bg-tertiary: #222;
+    --accent: #dc2626;
+    --accent-hover: #ef4444;
+    --border: #2a2a2a;
+    --shadow: rgba(0, 0, 0, 0.5);
+    --shadow-md: rgba(0, 0, 0, 0.7);
+
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+}
+
+/* Navigation Dark Mode */
+.dark-nav {
+    background-color: rgba(10, 10, 10, 0.98);
+    border-bottom-color: var(--border);
+}
+
+.dark-nav .nav-brand a,
+.dark-nav .nav-links a {
+    color: var(--text-secondary);
+}
+
+.dark-nav .nav-links a:hover,
+.dark-nav .nav-links a.active {
+    color: var(--text-primary);
+}
+
+/* Hero Dark Mode */
+.dark-hero {
+    background: linear-gradient(135deg, #1a1a1a 0%, #0a0a0a 100%);
+    border-bottom-color: var(--border);
+}
+
+.dark-hero h1 {
+    color: var(--text-primary);
+}
+
+.dark-hero .tagline {
+    color: var(--text-secondary);
+}
+
+/* Featured Post Dark Mode */
+.dark-featured {
+    background-color: transparent;
+}
+
+.dark-featured .featured-card {
+    background: var(--bg-secondary);
+    border-color: var(--border);
+}
+
+.dark-featured .featured-card:hover {
+    box-shadow: 0 12px 32px var(--shadow-md);
+}
+
+.dark-featured .featured-content h2 a {
+    color: var(--text-primary);
+}
+
+.dark-featured .featured-content p {
+    color: var(--text-secondary);
+}
+
+.dark-featured .read-more {
+    color: var(--accent);
+}
+
+/* Movie Category Badge */
+.movie-category {
+    background: var(--accent);
+    color: white;
+}
+
+/* Container Dark Mode */
+.dark-container {
+    background-color: transparent;
+}
+
+/* Section Title */
+.dark-container .section-title {
+    color: var(--text-primary);
+    border-bottom-color: var(--border);
+}
+
+/* Post Cards Dark Mode */
+.dark-card {
+    background: var(--bg-secondary);
+    border-color: var(--border);
+}
+
+.dark-card:hover {
+    box-shadow: 0 8px 24px var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.dark-card .post-content h3 a {
+    color: var(--text-primary);
+}
+
+.dark-card .post-content h3 a:hover {
+    color: var(--accent);
+}
+
+.dark-card .post-content p {
+    color: var(--text-secondary);
+}
+
+.dark-card .post-meta time {
+    color: var(--text-tertiary);
+}
+
+/* Rating Stars */
+.rating {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    color: #fbbf24;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.rating span {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    font-weight: 500;
+}
+
+/* Sidebar Dark Mode */
+.dark-sidebar .widget {
+    background: var(--bg-secondary);
+    border-color: var(--border);
+}
+
+.dark-sidebar .widget h3 {
+    color: var(--text-primary);
+}
+
+.dark-sidebar .widget p {
+    color: var(--text-secondary);
+}
+
+/* Rating Guide */
+.rating-guide {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.rating-guide p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+}
+
+.rating-guide p:last-child {
+    border-bottom: none;
+}
+
+.rating-guide strong {
+    color: #fbbf24;
+    font-weight: normal;
+}
+
+/* Category List Dark */
+.dark-sidebar .category-list a {
+    color: var(--text-primary);
+}
+
+.dark-sidebar .category-list a:hover {
+    color: var(--accent);
+}
+
+.dark-sidebar .category-list .count {
+    color: var(--text-tertiary);
+}
+
+/* Newsletter Form Dark */
+.dark-sidebar .newsletter-form input {
+    background: var(--bg-primary);
+    border-color: var(--border);
+    color: var(--text-primary);
+}
+
+.dark-sidebar .newsletter-form input:focus {
+    border-color: var(--accent);
+}
+
+.dark-sidebar .newsletter-form input::placeholder {
+    color: var(--text-tertiary);
+}
+
+.dark-sidebar .newsletter-form button {
+    background: var(--accent);
+}
+
+.dark-sidebar .newsletter-form button:hover {
+    background: var(--accent-hover);
+}
+
+.dark-sidebar .newsletter-note {
+    color: var(--text-tertiary);
+}
+
+/* Footer Dark Mode */
+.dark-footer {
+    background: var(--bg-secondary);
+    border-top-color: var(--border);
+}
+
+.dark-footer .footer-section h4 {
+    color: var(--text-primary);
+}
+
+.dark-footer .footer-section p {
+    color: var(--text-secondary);
+}
+
+.dark-footer .footer-links a {
+    color: var(--text-secondary);
+}
+
+.dark-footer .footer-links a:hover {
+    color: var(--accent);
+}
+
+.dark-footer .footer-bottom {
+    border-top-color: var(--border);
+}
+
+.dark-footer .footer-bottom p {
+    color: var(--text-tertiary);
+}
+
+/* Grid Layout Override for Reviews */
+.reviews-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+/* Active Navigation Link */
+.nav-links a.active {
+    position: relative;
+}
+
+.nav-links a.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1rem;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: var(--accent);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    .reviews-grid {
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links a.active::after {
+        display: none;
+    }
+}
+
+/* Image Hover Effects */
+.dark-card .post-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.dark-card .post-image::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.dark-card:hover .post-image::after {
+    opacity: 1;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Selection Color */
+::selection {
+    background: var(--accent);
+    color: white;
+}
+
+::-moz-selection {
+    background: var(--accent);
+    color: white;
+}
